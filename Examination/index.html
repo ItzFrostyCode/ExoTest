@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ExoTestSTI -</title>
+    <meta name="description" content="ExoTest is a premium, web-based assessment system featuring randomized multiple-choice exams, interactive review modes, and built-in document viewers.">
+    <meta name="keywords" content="examination system, test portal, quiz app, online exam, exo test, assessment, multiple choice">
+    <meta name="author" content="Joshua Wayman Arabejo">
+    <meta name="robots" content="index, follow">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="ExoTest - Premium Assessment System">
+    <meta property="og:description" content="Take randomized exams and review your materials with ExoTest's premium assessment platform.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="ExoTest - Premium Assessment System">
+    <meta name="twitter:description" content="Take randomized exams and review your materials with ExoTest's premium assessment platform.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <nav class="navbar">
+            <div class="logo">
+                <i class='bx bxl-codepen'></i>
+                <span>ExoTest</span>
+            </div>
+            <div class="user-status">
+                <span id="nav-term-display"></span>
+            </div>
+        </nav>
+        <main id="main-content">
+            <section id="home-view" class="view active-view slide-in">
+                <div class="hero">
+                    <h1>Ready to test your knowledge?</h1>
+                    <p>Select your subject and term to begin the exam. Good luck!</p>
+                </div>
+                <div class="setup-form glass-panel">
+                    <div class="form-group">
+                        <label for="exam-select">1. Select Subject</label>
+                        <div class="custom-select">
+                            <select id="exam-select">
+                                <option value="" disabled selected>Choose a Subject...</option>
+                                <option value="cyber_security">Cyber Security Fundamentals</option>
+                                <option value="mobile_systems">Mobile Systems</option>
+                                <option value="web_systems">Web Systems</option>
+                            </select>
+                            <i class='bx bx-chevron-down'></i>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>2. Select Term</label>
+                        <div class="term-options" id="term-options-container">
+                            <button class="term-btn" data-term="Prelim">Prelim</button>
+                            <button class="term-btn" data-term="Midterm">Midterm</button>
+                            <button class="term-btn" data-term="Prefinal">Prefinal</button>
+                            <button class="term-btn" data-term="Final">Final</button>
+                        </div>
+                    </div>
+                    <div class="home-actions">
+                        <button id="start-btn" class="primary-btn" disabled>
+                            Start Exam
+                            <i class='bx bx-right-arrow-alt'></i>
+                        </button>
+                        <button id="open-reviewer-btn" class="accent-btn">
+                            <i class='bx bx-book-reader'></i>
+                            Open Reviewer
+                        </button>
+                    </div>
+                    <div id="start-error" class="error-msg"></div>
+                </div>
+            </section>
+            <section id="exam-view" class="view">
+                <div class="exam-header glass-panel">
+                    <div class="exam-meta">
+                        <h2 id="exam-title-display">Subject Name</h2>
+                        <span class="badge" id="exam-term-display">Term</span>
+                    </div>
+                    <div class="progress-container">
+                        <div class="progress-details">
+                            <span>Progress</span>
+                            <span id="progress-text">1 / 50</span>
+                        </div>
+                        <div class="progress-bar-track">
+                            <div class="progress-bar-fill" id="progress-bar"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="question-container glass-panel fade-in" id="question-container">
+                    <h3 class="question-text" id="question-text">Loading question...</h3>
+                    <div class="options-grid" id="options-grid">
+                    </div>
+                </div>
+                <div class="exam-controls">
+                    <button id="prev-btn" class="secondary-btn"><i class='bx bx-chevron-left'></i> Previous</button>
+                    <div class="controls-right">
+                        <button id="next-btn" class="primary-btn">Next <i class='bx bx-chevron-right'></i></button>
+                        <button id="submit-btn" class="accent-btn" style="display: none;">Submit Exam <i class='bx bx-check-double'></i></button>
+                    </div>
+                </div>
+            </section>
+            <section id="review-view" class="view">
+                <div class="review-header slide-in">
+                    <h2>Exam Results</h2>
+                    <p>Review your performance below.</p>
+                </div>
+                <div class="score-cards glass-panel slide-in">
+                    <div class="score-card total-score">
+                        <div class="score-ring">
+                            <svg viewBox="0 0 36 36" class="circular-chart">
+                                <path class="circle-bg" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                                <path class="circle" id="score-circle" stroke-dasharray="0, 100" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                            </svg>
+                            <div class="score-text">
+                                <span id="final-score-val">0</span>%
+                            </div>
+                        </div>
+                    </div>
+                    <div class="score-stats">
+                        <div class="stat-card correct">
+                            <i class='bx bx-check-circle'></i>
+                            <div>
+                                <h4>Correct</h4>
+                                <p id="correct-count">0</p>
+                            </div>
+                        </div>
+                        <div class="stat-card incorrect">
+                            <i class='bx bx-x-circle'></i>
+                            <div>
+                                <h4>Incorrect</h4>
+                                <p id="incorrect-count">0</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-actions slide-in">
+                    <button id="retake-incorrect-btn" class="accent-btn">
+                        <i class='bx bx-refresh'></i> Retake Incorrect Questions
+                    </button>
+                    <button id="finish-btn" class="secondary-btn">
+                        Exit to Home
+                    </button>
+                </div>
+                <div class="review-list glass-panel slide-in" style="animation-delay: 0.1s;">
+                    <h3>Detailed Breakdown</h3>
+                    <div id="review-questions-container">
+                    </div>
+                </div>
+            </section>
+        </main>
+        <section id="reviewer-view" class="view">
+            <div class="reviewer-header glass-panel">
+                <button id="close-reviewer-btn" class="secondary-btn">
+                    <i class='bx bx-chevron-left'></i> Back
+                </button>
+                <div class="reviewer-title">
+                    <h2>Study Materials</h2>
+                    <span id="file-counter" class="badge">0 Files</span>
+                </div>
+                <div class="reviewer-actions">
+                    <label for="file-upload" class="primary-btn upload-lbl">
+                        <i class='bx bx-folder-plus'></i> Add Files
+                    </label>
+                    <input type="file" id="file-upload" multiple accept=".pdf,.doc,.docx,.ppt,.pptx" style="display: none;">
+                </div>
+            </div>
+            <div class="reviewer-body glass-panel" id="reviewer-stack-container">
+                <div id="reviewer-empty-state" class="empty-state">
+                    <i class='bx bx-file-blank'></i>
+                    <h3>No Materials Added</h3>
+                    <p>Click "Add Files" above to load PDFs or other documents to review.</p>
+                </div>
+                <div id="reviewer-carousel">
+                </div>
+                <div class="swipe-indicators" id="swipe-indicators">
+                </div>
+            </div>
+            <div class="reviewer-instructions">
+                <i class='bx bx-info-circle'></i> Swipe Left / Right to change files. Scroll Up / Down to read.
+            </div>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

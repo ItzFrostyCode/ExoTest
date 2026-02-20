@@ -1,0 +1,497 @@
+[
+  {
+    "id": 1,
+    "question": "What is the standard markup language for creating Web pages, no matter how simple or complex?",
+    "options": [
+      "Cascading Style Sheet (CSS)",
+      "HyperText Markup Language (HTML)",
+      "JavaScript",
+      "Application Programming Interface (API)"
+    ],
+    "answer": "HyperText Markup Language (HTML)"
+  },
+  {
+    "id": 2,
+    "question": "Who introduced HTML as a technology standard in 1993?",
+    "options": [
+      "Joe Casabona",
+      "W3Schools",
+      "World Wide Web Consortium",
+      "Tim Berners-Lee"
+    ],
+    "answer": "Tim Berners-Lee"
+  },
+  {
+    "id": 3,
+    "question": "Which organization manages the specifications of what is in HTML and what is not?",
+    "options": [
+      "World Wide Web Consortium (W3C)",
+      "Apple",
+      "Microsoft",
+      "Adobe"
+    ],
+    "answer": "World Wide Web Consortium (W3C)"
+  },
+  {
+    "id": 4,
+    "question": "What is a critical requirement for saving an HTML document so it can be read as such by web browsers?",
+    "options": [
+      "Saving it with a .txt extension",
+      "Saving it with a .html file extension",
+      "Saving it with a .css extension",
+      "Saving it as a Microsoft Word document"
+    ],
+    "answer": "Saving it with a .html file extension"
+  },
+  {
+    "id": 5,
+    "question": "What component of an HTML document consists of a start tag, content, and an end tag?",
+    "options": [
+      "HTML Element",
+      "HTML Attribute",
+      "HTML Property",
+      "HTML Declaration"
+    ],
+    "answer": "HTML Element"
+  },
+  {
+    "id": 6,
+    "question": "What is placed within an element's opening tag to provide additional styling, and is also known as a name=value pair?",
+    "options": [
+      "HTML Element",
+      "HTML Tag",
+      "HTML Attribute",
+      "HTML Form"
+    ],
+    "answer": "HTML Attribute"
+  },
+  {
+    "id": 7,
+    "question": "What are the strings or sequence of characters enclosed inside the angle brackets (<,>) called?",
+    "options": [
+      "Elements",
+      "Attributes",
+      "Tags",
+      "Values"
+    ],
+    "answer": "Tags"
+  },
+  {
+    "id": 8,
+    "question": "How many levels of headings are available in HTML?",
+    "options": [
+      "Three (3) levels",
+      "Four (4) levels",
+      "Five (5) levels",
+      "Six (6) levels"
+    ],
+    "answer": "Six (6) levels"
+  },
+  {
+    "id": 9,
+    "question": "Which attribute specifies the URL of the webpage the link goes to?",
+    "options": [
+      "src",
+      "href",
+      "alt",
+      "rel"
+    ],
+    "answer": "href"
+  },
+  {
+    "id": 10,
+    "question": "What type of URL directs a user to a file within the same website?",
+    "options": [
+      "Absolute URL",
+      "Relative URL",
+      "External URL",
+      "Static URL"
+    ],
+    "answer": "Relative URL"
+  },
+  {
+    "id": 11,
+    "question": "What tag is used to construct an alternative way to interact with the server and collect user inputs?",
+    "options": [
+      "<table>",
+      "<ul>",
+      "<form>",
+      "<div>"
+    ],
+    "answer": "<form>"
+  },
+  {
+    "id": 12,
+    "question": "In an HTML table, which tag indicates the top row that acts as a title for the type of information in each column?",
+    "options": [
+      "<tr>",
+      "<td>",
+      "<th>",
+      "<tbody>"
+    ],
+    "answer": "<th>"
+  },
+  {
+    "id": 13,
+    "question": "Which attribute is used to join two or more columns in an HTML table?",
+    "options": [
+      "rowspan",
+      "border",
+      "margin",
+      "colspan"
+    ],
+    "answer": "colspan"
+  },
+  {
+    "id": 14,
+    "question": "Which tag tells the browser what type of document is about to be processed, without which the HTML document will not work?",
+    "options": [
+      "<html>",
+      "<!DOCTYPE>",
+      "<head>",
+      "<title>"
+    ],
+    "answer": "<!DOCTYPE>"
+  },
+  {
+    "id": 15,
+    "question": "Which HTML tag is also referred to as the \"root element\" and is the container for all other HTML elements except for <!DOCTYPE>?",
+    "options": [
+      "<head>",
+      "<meta>",
+      "<body>",
+      "<html>"
+    ],
+    "answer": "<html>"
+  },
+  {
+    "id": 16,
+    "question": "Which tag is used to specify the page description, author of the document, character coding, and other data about data?",
+    "options": [
+      "<title>",
+      "<script>",
+      "<meta>",
+      "<link>"
+    ],
+    "answer": "<meta>"
+  },
+  {
+    "id": 17,
+    "question": "Which tag defines the connection between the current document and an external source?",
+    "options": [
+      "<link>",
+      "<script>",
+      "<meta>",
+      "<style>"
+    ],
+    "answer": "<link>"
+  },
+  {
+    "id": 18,
+    "question": "What language provides the style and describes how a webpage should look in terms of colors, fonts, and spacing?",
+    "options": [
+      "HyperText Markup Language",
+      "JavaScript",
+      "Cascading Style Sheet",
+      "Extensible Markup Language"
+    ],
+    "answer": "Cascading Style Sheet"
+  },
+  {
+    "id": 19,
+    "question": "In a CSS syntax or ruleset, what do you call the specific HTML element to be styled?",
+    "options": [
+      "Declaration",
+      "Property",
+      "Selector",
+      "Value"
+    ],
+    "answer": "Selector"
+  },
+  {
+    "id": 20,
+    "question": "What do you call the approach when the CSS ruleset is placed inside the HTML document using the <style> tag?",
+    "options": [
+      "External Style Sheet",
+      "Internal Style Sheet",
+      "Inline Style Sheet",
+      "Font Stack"
+    ],
+    "answer": "Internal Style Sheet"
+  },
+  {
+    "id": 21,
+    "question": "When using an External Style Sheet, what tag is used in the head of the HTML document to reference the separate file?",
+    "options": [
+      "<style>",
+      "<meta>",
+      "<body>",
+      "<link>"
+    ],
+    "answer": "<link>"
+  },
+  {
+    "id": 22,
+    "question": "What CSS process uses a comma-separated list of fonts from highest to lowest priority to define the font?",
+    "options": [
+      "Font stack",
+      "Font style",
+      "Font weight",
+      "Font size"
+    ],
+    "answer": "Font stack"
+  },
+  {
+    "id": 23,
+    "question": "Which CSS property uses units of measurement such as pixels (px) and percentages (%) to resize text?",
+    "options": [
+      "font-family",
+      "font-weight",
+      "text-align",
+      "font-size"
+    ],
+    "answer": "font-size"
+  },
+  {
+    "id": 24,
+    "question": "Which CSS property applies different boldness to text using values such as normal, lighter, bold, and bolder?",
+    "options": [
+      "font-style",
+      "text-decoration",
+      "font-weight",
+      "text-align"
+    ],
+    "answer": "font-weight"
+  },
+  {
+    "id": 25,
+    "question": "Which CSS property allows emphasis lines to be added to text, such as underline, overline, and line-through?",
+    "options": [
+      "font-style",
+      "text-decoration",
+      "text-align",
+      "font-weight"
+    ],
+    "answer": "text-decoration"
+  },
+  {
+    "id": 26,
+    "question": "Which method defines colors in CSS using a six-character code preceded by a # symbol?",
+    "options": [
+      "RGB",
+      "Color names",
+      "Hexadecimal (hex) values",
+      "System default"
+    ],
+    "answer": "Hexadecimal (hex) values"
+  },
+  {
+    "id": 27,
+    "question": "Which descriptor value is used to set the background image without repetition?",
+    "options": [
+      "repeat-x",
+      "repeat-y",
+      "no-repeat",
+      "auto"
+    ],
+    "answer": "no-repeat"
+  },
+  {
+    "id": 28,
+    "question": "In the CSS box model, what property adds spacing around the content outside of the padding and borders?",
+    "options": [
+      "margin",
+      "padding",
+      "canvas",
+      "width"
+    ],
+    "answer": "margin"
+  },
+  {
+    "id": 29,
+    "question": "Which CSS border style creates a three-dimensional border that looks like it is carved into the canvas?",
+    "options": [
+      "Solid",
+      "Ridge",
+      "Outset",
+      "Groove"
+    ],
+    "answer": "Groove"
+  },
+  {
+    "id": 30,
+    "question": "Which tag is used to embed an image or an animated image on an HTML webpage and has no closing tag?",
+    "options": [
+      "<canvas>",
+      "<video>",
+      "<img>",
+      "<figure>"
+    ],
+    "answer": "<img>"
+  },
+  {
+    "id": 31,
+    "question": "Within the <img> tag, which attribute is used to determine an alternate text for the image?",
+    "options": [
+      "src",
+      "href",
+      "alt",
+      "style"
+    ],
+    "answer": "alt"
+  },
+  {
+    "id": 32,
+    "question": "What HTML tag is used to define an unordered list that is marked by bullets?",
+    "options": [
+      "<ol>",
+      "<li>",
+      "<ul>",
+      "<dl>"
+    ],
+    "answer": "<ul>"
+  },
+  {
+    "id": 33,
+    "question": "In an HTML description list, which tag is used to describe each term?",
+    "options": [
+      "<dl>",
+      "<dt>",
+      "<dd>",
+      "<li>"
+    ],
+    "answer": "<dd>"
+  },
+  {
+    "id": 34,
+    "question": "Which tag is specifically used to color or mark up a part of a text or document?",
+    "options": [
+      "<div>",
+      "<span>",
+      "<nav>",
+      "<p>"
+    ],
+    "answer": "<span>"
+  },
+  {
+    "id": 35,
+    "question": "What HTML tag represents a page section specifically reserved for major blocks of navigation links?",
+    "options": [
+      "<ul>",
+      "<form>",
+      "<div>",
+      "<nav>"
+    ],
+    "answer": "<nav>"
+  },
+  {
+    "id": 36,
+    "question": "What symbol is used to specify the unique ID of an element in an HTML link?",
+    "options": [
+      "@",
+      "#",
+      "*",
+      "%"
+    ],
+    "answer": "#"
+  },
+  {
+    "id": 37,
+    "question": "Which attribute of the <label> tag must be equal to the ID attribute of the <input> element to attach them?",
+    "options": [
+      "name",
+      "value",
+      "type",
+      "for"
+    ],
+    "answer": "for"
+  },
+  {
+    "id": 38,
+    "question": "Which input type allows users to select one of the available options?",
+    "options": [
+      "<input type=\"checkbox\">",
+      "<input type=\"text\">",
+      "<input type=\"radio\">",
+      "<input type=\"button\">"
+    ],
+    "answer": "<input type=\"radio\">"
+  },
+  {
+    "id": 39,
+    "question": "Which input type allows users to select as many options as possible out of the available options?",
+    "options": [
+      "<input type=\"radio\">",
+      "<input type=\"checkbox\">",
+      "<input type=\"submit\">",
+      "<input type=\"date\">"
+    ],
+    "answer": "<input type=\"checkbox\">"
+  },
+  {
+    "id": 40,
+    "question": "What is the expected format for the <input type=\"date\"> control?",
+    "options": [
+      "hh:mm",
+      "yyyy-mm",
+      "Week#-yyyy",
+      "mm-dd-yyyy"
+    ],
+    "answer": "mm-dd-yyyy"
+  },
+  {
+    "id": 41,
+    "question": "Which input type displays a button for sending the form data to a form handler?",
+    "options": [
+      "<input type=\"reset\">",
+      "<input type=\"submit\">",
+      "<input type=\"button\">",
+      "<button type=\"submit\">"
+    ],
+    "answer": "<input type=\"submit\">"
+  },
+  {
+    "id": 42,
+    "question": "In an HTML form, which attribute specifies the address where the submitted data will be sent?",
+    "options": [
+      "action",
+      "method",
+      "value",
+      "for"
+    ],
+    "answer": "action"
+  },
+  {
+    "id": 43,
+    "question": "Which tag is used to define an audio file, using the <source> element for the audio source file?",
+    "options": [
+      "<audio>",
+      "<video>",
+      "<canvas>",
+      "<sound>"
+    ],
+    "answer": "<audio>"
+  },
+  {
+    "id": 44,
+    "question": "Which attribute is used to display a thumbnail before playing a video in the <video> tag?",
+    "options": [
+      "controls",
+      "src",
+      "alt",
+      "poster"
+    ],
+    "answer": "poster"
+  },
+  {
+    "id": 45,
+    "question": "Which tag is used as a container to draw graphics such as paths, boxes, circles, and text, but requires JavaScript to actually draw the graphics?",
+    "options": [
+      "<canvas>",
+      "<img>",
+      "<video>",
+      "<figure>"
+    ],
+    "answer": "<canvas>"
+  }
+]

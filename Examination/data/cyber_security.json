@@ -1,0 +1,442 @@
+[
+  {
+    "id": 1,
+    "question": "What refers to the state of the well-being of information and infrastructure in which the possibility of theft, tampering, or disruption of information and services is kept low or tolerable?",
+    "options": [
+      "Security Challenge",
+      "Information Security",
+      "Information Assurance Technical Framework",
+      "Cyber Kill Chain"
+    ],
+    "answer": "Information Security"
+  },
+  {
+    "id": 2,
+    "question": "Which element of information security is defined as the assurance that information is accessible only to authorized people?",
+    "options": [
+      "Confidentiality",
+      "Integrity",
+      "Availability",
+      "Authenticity"
+    ],
+    "answer": "Confidentiality"
+  },
+  {
+    "id": 3,
+    "question": "In the Security, Functionality, and Usability Triangle, what does the \"Usability\" component represent?",
+    "options": [
+      "The set of features provided by the system",
+      "The restrictions imposed on accessing the system",
+      "The GUI components used to design the system for ease of use",
+      "The mathematical functions used to verify block data"
+    ],
+    "answer": "The GUI components used to design the system for ease of use"
+  },
+  {
+    "id": 4,
+    "question": "Which mathematical equation accurately represents the components of a security attack?",
+    "options": [
+      "Attacks = Motive(Goal) + Method + Vulnerability",
+      "Attacks = Functionality + Usability + Security",
+      "Attacks = Reconnaissance + Scanning + Exploitation",
+      "Attacks = Tactics + Techniques + Procedures"
+    ],
+    "answer": "Attacks = Motive(Goal) + Method + Vulnerability"
+  },
+  {
+    "id": 5,
+    "question": "Which classification of attack involves intercepting and monitoring network traffic and data flow without tampering with the data?",
+    "options": [
+      "Active Attacks",
+      "Close-in Attacks",
+      "Insider Attacks",
+      "Passive Attacks"
+    ],
+    "answer": "Passive Attacks"
+  },
+  {
+    "id": 6,
+    "question": "What type of attack occurs when attackers tamper with hardware or software at its source or when it is in transit before installation?",
+    "options": [
+      "Distribution Attacks",
+      "Close-in Attacks",
+      "Insider Attacks",
+      "Active Attacks"
+    ],
+    "answer": "Distribution Attacks"
+  },
+  {
+    "id": 7,
+    "question": "Which information security attack vector focuses on stealing information from the victim machine without the user's awareness and is generally targeted at large companies and government networks?",
+    "options": [
+      "Botnet",
+      "Advanced Persistent Threats (APT)",
+      "Ransomware",
+      "Phishing"
+    ],
+    "answer": "Advanced Persistent Threats (APT)"
+  },
+  {
+    "id": 8,
+    "question": "What type of malware restricts access to the computer system's files and folders and demands an online payment to remove the restrictions?",
+    "options": [
+      "Virus",
+      "Worm",
+      "Ransomware",
+      "Botnet"
+    ],
+    "answer": "Ransomware"
+  },
+  {
+    "id": 9,
+    "question": "Which proprietary information security standard provides comprehensive requirements for organizations that handle cardholder information for major debit, credit, and ATM cards?",
+    "options": [
+      "ISO/IEC 27001:2013",
+      "Payment Card Industry Data Security Standard (PCI DSS)",
+      "Health Insurance Portability and Accountability Act (HIPAA)",
+      "General Data Protection Regulation (GDPR)"
+    ],
+    "answer": "Payment Card Industry Data Security Standard (PCI DSS)"
+  },
+  {
+    "id": 10,
+    "question": "Under HIPAA, which rule establishes national standards to protect individuals' electronic personal health information that is created, received, used, or maintained by a covered entity?",
+    "options": [
+      "Privacy Rule",
+      "Enforcement Rule",
+      "Security Rule",
+      "Electronic Transactions and Code Set Standards"
+    ],
+    "answer": "Security Rule"
+  },
+  {
+    "id": 11,
+    "question": "Under the Sarbanes-Oxley (SOX) Act, which title mandates that senior executives take individual responsibility for the accuracy and completeness of corporate financial reports?",
+    "options": [
+      "Title I: Public Company Accounting Oversight Board",
+      "Title II: Auditor Independence",
+      "Title III: Corporate Responsibility",
+      "Title IV: Enhanced Financial Disclosures"
+    ],
+    "answer": "Title III: Corporate Responsibility"
+  },
+  {
+    "id": 12,
+    "question": "Which regulation, drafted by the European Union, is one of the most stringent privacy and security laws globally and imposes obligations on organizations anywhere that collect data related to people in the EU?",
+    "options": [
+      "Sarbanes-Oxley (SOX) Act",
+      "Digital Millennium Copyright Act (DMCA)",
+      "Data Protection Act 2018 (DPA)",
+      "General Data Protection Regulation (GDPR)"
+    ],
+    "answer": "General Data Protection Regulation (GDPR)"
+  },
+  {
+    "id": 13,
+    "question": "According to the GDPR Data Protection Principles, which principle states that you must keep personal data accurate and up to date?",
+    "options": [
+      "Data minimization",
+      "Accuracy",
+      "Storage limitation",
+      "Purpose limitation"
+    ],
+    "answer": "Accuracy"
+  },
+  {
+    "id": 14,
+    "question": "In the Cyber Kill Chain methodology, what phase involves an adversary collecting as much information about the target as possible to probe for weak points before actually attacking?",
+    "options": [
+      "Exploitation",
+      "Reconnaissance",
+      "Delivery",
+      "Weaponization"
+    ],
+    "answer": "Reconnaissance"
+  },
+  {
+    "id": 15,
+    "question": "What phase of the Cyber Kill Chain is responsible for establishing two-way communication between the victim's system and an adversary-controlled server?",
+    "options": [
+      "Installation",
+      "Command and Control",
+      "Actions on Objectives",
+      "Delivery"
+    ],
+    "answer": "Command and Control"
+  },
+  {
+    "id": 16,
+    "question": "What does the term \"Tactics\" refer to in Tactics, Techniques, and Procedures (TTPs)?",
+    "options": [
+      "The technical methods used by an attacker to achieve intermediate results",
+      "The organizational approach followed by the threat actors to launch an attack",
+      "A guideline that describes the way an attacker performs their attack from beginning to end",
+      "The process of covering tracks to prevent detection"
+    ],
+    "answer": "A guideline that describes the way an attacker performs their attack from beginning to end"
+  },
+  {
+    "id": 17,
+    "question": "Which of the following is an example of a computed Indicator of Compromise (IoC)?",
+    "options": [
+      "IP addresses",
+      "E-mail addresses",
+      "Hash values",
+      "Executing a PowerShell script"
+    ],
+    "answer": "Hash values"
+  },
+  {
+    "id": 18,
+    "question": "What category of Indicators of Compromise (IoC) includes URLs, domain names, and IP addresses?",
+    "options": [
+      "E-mail Indicators",
+      "Network Indicators",
+      "Host-Based Indicators",
+      "Behavioral Indicators"
+    ],
+    "answer": "Network Indicators"
+  },
+  {
+    "id": 19,
+    "question": "Which hacker class consists of unskilled individuals who compromise systems by running scripts, tools, and software developed by real hackers?",
+    "options": [
+      "Gray Hats",
+      "Script Kiddies",
+      "Suicide Hackers",
+      "State-Sponsored Hackers"
+    ],
+    "answer": "Script Kiddies"
+  },
+  {
+    "id": 20,
+    "question": "Which threat actors are employed by the government to penetrate and gain top-secret information from the systems of other government or military organizations?",
+    "options": [
+      "State-Sponsored Hackers",
+      "Hacktivists",
+      "Industrial Spies",
+      "Criminal Syndicates"
+    ],
+    "answer": "State-Sponsored Hackers"
+  },
+  {
+    "id": 21,
+    "question": "What is the first phase of the hacking cycle?",
+    "options": [
+      "Scanning",
+      "Maintaining Access",
+      "Reconnaissance",
+      "Clearing Tracks"
+    ],
+    "answer": "Reconnaissance"
+  },
+  {
+    "id": 22,
+    "question": "Which reconnaissance technique involves looking through an organization's trash for discarded sensitive information?",
+    "options": [
+      "Sniffing",
+      "Footprinting",
+      "Dumpster diving",
+      "Wiretapping"
+    ],
+    "answer": "Dumpster diving"
+  },
+  {
+    "id": 23,
+    "question": "During which hacking phase does an attacker try to retain their ownership of the system by installing a backdoor or a Trojan?",
+    "options": [
+      "Scanning",
+      "Gaining Access",
+      "Maintaining Access",
+      "Clearing Tracks"
+    ],
+    "answer": "Maintaining Access"
+  },
+  {
+    "id": 24,
+    "question": "What technique involves hiding data within other data, such as in image and sound files, to avoid detection?",
+    "options": [
+      "Steganography",
+      "Spoofing",
+      "Tunneling",
+      "Phishing"
+    ],
+    "answer": "Steganography"
+  },
+  {
+    "id": 25,
+    "question": "What is the important distinction between ethical hackers and crackers?",
+    "options": [
+      "Tools used",
+      "Target selection",
+      "Technical knowledge",
+      "Consent"
+    ],
+    "answer": "Consent"
+  },
+  {
+    "id": 26,
+    "question": "Which of the following is considered a non-technical skill for an ethical hacker?",
+    "options": [
+      "In-depth knowledge of networking concepts",
+      "The ability to quickly learn and adapt to new technologies",
+      "High technical knowledge of how to launch attacks",
+      "In-depth knowledge of major operating environments"
+    ],
+    "answer": "The ability to quickly learn and adapt to new technologies"
+  },
+  {
+    "id": 27,
+    "question": "What advanced Google hacking operator restricts search results to the specified site or domain?",
+    "options": [
+      "inurl:",
+      "site:",
+      "info:",
+      "link:"
+    ],
+    "answer": "site:"
+  },
+  {
+    "id": 28,
+    "question": "Which Google advanced search operator restricts results to only the pages containing all the query terms specified in the URL?",
+    "options": [
+      "allinurl:",
+      "allintitle:",
+      "inanchor:",
+      "allinanchor:"
+    ],
+    "answer": "allinurl:"
+  },
+  {
+    "id": 29,
+    "question": "Which advanced Google search operator displays Google's cached version of a web page instead of the current version?",
+    "options": [
+      "info:",
+      "related:",
+      "cache:",
+      "filetype:"
+    ],
+    "answer": "cache:"
+  },
+  {
+    "id": 30,
+    "question": "What footprinting tool automatically extracts targeted contact data (e-mail, phone, fax) and meta tags from a website?",
+    "options": [
+      "Whois Lookup",
+      "ICMP Traceroute",
+      "Web Data Extractor",
+      "Nmap"
+    ],
+    "answer": "Web Data Extractor"
+  },
+  {
+    "id": 31,
+    "question": "In the Windows operating system, what is the default command used to perform an ICMP traceroute?",
+    "options": [
+      "traceroute",
+      "tcptraceroute",
+      "ping",
+      "tracert"
+    ],
+    "answer": "tracert"
+  },
+  {
+    "id": 32,
+    "question": "What security scanner explores computer networks to discover hosts, ports, and services, thus creating a \"map\" of the network?",
+    "options": [
+      "Web Data Extractor",
+      "Nmap",
+      "MegaPing",
+      "Unicornscan"
+    ],
+    "answer": "Nmap"
+  },
+  {
+    "id": 33,
+    "question": "When using Unicornscan, what value in the acquired scan result helps identify the OS of the target machine?",
+    "options": [
+      "IP Address",
+      "Port number",
+      "TTL values",
+      "MAC address"
+    ],
+    "answer": "TTL values"
+  },
+  {
+    "id": 34,
+    "question": "What Windows utility helps in troubleshooting NetBIOS name resolution problems and allows attackers to enumerate NetBIOS over TCP/IP statistics?",
+    "options": [
+      "Netscan",
+      "Nbtstat",
+      "NetBIOS Enumerator",
+      "Traceroute"
+    ],
+    "answer": "Nbtstat"
+  },
+  {
+    "id": 35,
+    "question": "Which nbtstat parameter purges the name cache and reloads all #PRE-tagged entries from the Lmhosts file?",
+    "options": [
+      "-c",
+      "-r",
+      "-R",
+      "-RR"
+    ],
+    "answer": "-R"
+  },
+  {
+    "id": 36,
+    "question": "Which information security element guarantees that the sender of a message cannot later deny having sent it, and the recipient cannot deny receiving it?",
+    "options": [
+      "Authenticity",
+      "Integrity",
+      "Availability",
+      "Non-repudiation"
+    ],
+    "answer": "Non-repudiation"
+  },
+  {
+    "id": 37,
+    "question": "Which cyber law provides a comprehensive framework for ensuring the effectiveness of information security controls over information resources that support federal operations and assets?",
+    "options": [
+      "The Digital Millennium Copyright Act (DMCA)",
+      "The Federal Information Security Management Act (FISMA)",
+      "Health Insurance Portability and Accountability Act (HIPAA)",
+      "Sarbanes-Oxley (SOX) Act"
+    ],
+    "answer": "The Federal Information Security Management Act (FISMA)"
+  },
+  {
+    "id": 38,
+    "question": "What type of attack leverages backdoors created by software or hardware vendors at the time of manufacture?",
+    "options": [
+      "Distribution Attacks",
+      "Close-in Attacks",
+      "Passive Attacks",
+      "Active Attacks"
+    ],
+    "answer": "Distribution Attacks"
+  },
+  {
+    "id": 39,
+    "question": "In the Cyber Kill Chain, which phase immediately follows the Weaponization phase?",
+    "options": [
+      "Exploitation",
+      "Installation",
+      "Delivery",
+      "Command and Control"
+    ],
+    "answer": "Delivery"
+  },
+  {
+    "id": 40,
+    "question": "Which of the following is considered a behavioral Indicator of Compromise (IoC)?",
+    "options": [
+      "Unusual HTML response size",
+      "File hashes",
+      "Domain names",
+      "Executing a PowerShell script"
+    ],
+    "answer": "Executing a PowerShell script"
+  }
+]

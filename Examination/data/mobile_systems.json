@@ -1,0 +1,497 @@
+[
+  {
+    "id": 1,
+    "question": "What benefit allows a mobile app user to access and share information anytime or anywhere?",
+    "options": [
+      "Productivity",
+      "Personalization",
+      "Convenience",
+      "Security"
+    ],
+    "answer": "Convenience"
+  },
+  {
+    "id": 2,
+    "question": "Which benefit of using mobile apps involves changing settings based on preferences and receiving real-time notifications?",
+    "options": [
+      "Convenience",
+      "Personalization",
+      "Productivity",
+      "Compatibility"
+    ],
+    "answer": "Personalization"
+  },
+  {
+    "id": 3,
+    "question": "Which benefit of using mobile apps allows users to write, read, and present their reports using only their mobile phones?",
+    "options": [
+      "Productivity",
+      "Convenience",
+      "Securing users",
+      "Personalization"
+    ],
+    "answer": "Productivity"
+  },
+  {
+    "id": 4,
+    "question": "What does an Integrated Development Environment (IDE) typically consist of?",
+    "options": [
+      "An emulator, a database, and an operating system",
+      "A code editor, compiler, debugger, and a GUI builder",
+      "A web browser, standard web technologies, and plugins",
+      "A server, an intent filter, and a manifest file"
+    ],
+    "answer": "A code editor, compiler, debugger, and a GUI builder"
+  },
+  {
+    "id": 5,
+    "question": "Which IDE is the official environment for Android application development and is based on IntelliJ IDEA?",
+    "options": [
+      "Xcode",
+      "Xamarin",
+      "Android Studio",
+      "Apache Cordova"
+    ],
+    "answer": "Android Studio"
+  },
+  {
+    "id": 6,
+    "question": "Which development environment allows users to build apps and run them directly on their Apple devices?",
+    "options": [
+      "Corona",
+      "Android Studio",
+      "Xamarin",
+      "Xcode"
+    ],
+    "answer": "Xcode"
+  },
+  {
+    "id": 7,
+    "question": "What programming language was created by Apple for iOS, OS X, and watchOS development?",
+    "options": [
+      "Kotlin",
+      "Swift",
+      "Lua",
+      "C++"
+    ],
+    "answer": "Swift"
+  },
+  {
+    "id": 8,
+    "question": "Which development environment extends the .NET developer platform with tools and libraries specifically for building cross-platform apps?",
+    "options": [
+      "Xamarin",
+      "Corona",
+      "Apache Cordova",
+      "Android Studio"
+    ],
+    "answer": "Xamarin"
+  },
+  {
+    "id": 9,
+    "question": "Which free, cross-platform framework is ideal for creating mobile apps and games and uses the Lua scripting language?",
+    "options": [
+      "Apache Cordova",
+      "Corona",
+      "Xcode",
+      "Xamarin"
+    ],
+    "answer": "Corona"
+  },
+  {
+    "id": 10,
+    "question": "Which open-source mobile development framework allows the use of standard web technologies like HTML5, CSS3, and JavaScript?",
+    "options": [
+      "Android Studio",
+      "Xamarin",
+      "Apache Cordova",
+      "Corona"
+    ],
+    "answer": "Apache Cordova"
+  },
+  {
+    "id": 11,
+    "question": "Which app development challenge involves addressing the needs of target users and studying the current market scenario?",
+    "options": [
+      "Supporting multiple screen types",
+      "Securing users",
+      "Maximizing app performance",
+      "Understanding the market and the user"
+    ],
+    "answer": "Understanding the market and the user"
+  },
+  {
+    "id": 12,
+    "question": "Which app development challenge affects how screens and UI elements are designed due to the different sizes and shapes of devices?",
+    "options": [
+      "Supporting multiple screen types",
+      "Remaining compatible with older versions",
+      "Maximizing app performance",
+      "Understanding the market and the user"
+    ],
+    "answer": "Supporting multiple screen types"
+  },
+  {
+    "id": 13,
+    "question": "The performance of an app is affected by factors such as battery life, multimedia content, and internet access under which challenge?",
+    "options": [
+      "Supporting multiple screen types",
+      "Maximizing app performance",
+      "Securing users",
+      "Remaining compatible with older versions"
+    ],
+    "answer": "Maximizing app performance"
+  },
+  {
+    "id": 14,
+    "question": "In the challenge of securing users, what is considered the most valuable asset that must be protected at all times?",
+    "options": [
+      "The app's source code",
+      "The device's battery life",
+      "The users' data",
+      "The manifest file"
+    ],
+    "answer": "The users' data"
+  },
+  {
+    "id": 15,
+    "question": "Why is remaining compatible with older versions considered a challenge in mobile app development?",
+    "options": [
+      "Older versions use different programming languages",
+      "Not all users may have upgraded or may be able to upgrade their devices",
+      "Emulators cannot run older versions of operating systems",
+      "Cross-platform frameworks do not support older devices"
+    ],
+    "answer": "Not all users may have upgraded or may be able to upgrade their devices"
+  },
+  {
+    "id": 16,
+    "question": "Which phase of the app development workflow involves installing the chosen IDE, creating an emulator, and connecting hardware devices?",
+    "options": [
+      "Development",
+      "Building and Running",
+      "Setup",
+      "Publishing"
+    ],
+    "answer": "Setup"
+  },
+  {
+    "id": 17,
+    "question": "During which app development workflow phase do you write code, design a UI, and create resources for different device types?",
+    "options": [
+      "Setup",
+      "Development",
+      "Debugging, Profiling, and Testing",
+      "Publishing"
+    ],
+    "answer": "Development"
+  },
+  {
+    "id": 18,
+    "question": "Which workflow phase involves building the project into a package that can be installed and run on an emulator or an Android-powered device?",
+    "options": [
+      "Debugging, Profiling, and Testing",
+      "Setup",
+      "Development",
+      "Building and Running"
+    ],
+    "answer": "Building and Running"
+  },
+  {
+    "id": 19,
+    "question": "Which iterative phase focuses on eliminating bugs and optimizing app performance?",
+    "options": [
+      "Debugging, Profiling, and Testing",
+      "Building and Running",
+      "Setup",
+      "Publishing"
+    ],
+    "answer": "Debugging, Profiling, and Testing"
+  },
+  {
+    "id": 20,
+    "question": "During the \"Publishing\" phase of the workflow, what is done to the app?",
+    "options": [
+      "It is written and designed for a UI",
+      "It is tested for bugs and optimized",
+      "It is configured, built for release, and distributed to users",
+      "It is installed on a local emulator for the first time"
+    ],
+    "answer": "It is configured, built for release, and distributed to users"
+  },
+  {
+    "id": 21,
+    "question": "Which programming language used in Android development combines object-oriented and functional programming features?",
+    "options": [
+      "C++",
+      "Kotlin",
+      "Swift",
+      "C#"
+    ],
+    "answer": "Kotlin"
+  },
+  {
+    "id": 22,
+    "question": "In Kotlin, which keyword is used to declare a variable that never changes?",
+    "options": [
+      "var",
+      "val",
+      "int",
+      "constant"
+    ],
+    "answer": "val"
+  },
+  {
+    "id": 23,
+    "question": "In Kotlin, which keyword is used to declare a variable that can change?",
+    "options": [
+      "val",
+      "string",
+      "let",
+      "var"
+    ],
+    "answer": "var"
+  },
+  {
+    "id": 24,
+    "question": "What are the essential building blocks of an Android app called?",
+    "options": [
+      "Intent filters",
+      "App components",
+      "Manifest files",
+      "Development environments"
+    ],
+    "answer": "App components"
+  },
+  {
+    "id": 25,
+    "question": "Which app component is the entry point for interacting with the user and represents a single screen with a user interface?",
+    "options": [
+      "Broadcast receiver",
+      "Service",
+      "Activity",
+      "Content provider"
+    ],
+    "answer": "Activity"
+  },
+  {
+    "id": 26,
+    "question": "Which app component runs in the background to perform long-running operations or work for remote processes?",
+    "options": [
+      "Service",
+      "Activity",
+      "Intent",
+      "Broadcast receiver"
+    ],
+    "answer": "Service"
+  },
+  {
+    "id": 27,
+    "question": "Which app component enables the system to deliver events, such as a low battery announcement, outside of a regular user flow?",
+    "options": [
+      "Content provider",
+      "Service",
+      "Activity",
+      "Broadcast receiver"
+    ],
+    "answer": "Broadcast receiver"
+  },
+  {
+    "id": 28,
+    "question": "Which app component manages a shared set of app data that can be requested by another app?",
+    "options": [
+      "Content provider",
+      "Broadcast receiver",
+      "Intent filter",
+      "Service"
+    ],
+    "answer": "Content provider"
+  },
+  {
+    "id": 29,
+    "question": "What is defined as a message by an Intent object that describes an action to perform and activates activities, services, and broadcast receivers?",
+    "options": [
+      "A manifest",
+      "An emulator",
+      "An intent",
+      "A category"
+    ],
+    "answer": "An intent"
+  },
+  {
+    "id": 30,
+    "question": "What file details the components that exist in an Android app?",
+    "options": [
+      "MainActivity.java",
+      "AndroidManifest.xml",
+      "AppTheme.css",
+      "strings.xml"
+    ],
+    "answer": "AndroidManifest.xml"
+  },
+  {
+    "id": 31,
+    "question": "What is the root element of the AndroidManifest.xml file?",
+    "options": [
+      "<application>",
+      "<activity>",
+      "<intent-filter>",
+      "<manifest>"
+    ],
+    "answer": "<manifest>"
+  },
+  {
+    "id": 32,
+    "question": "Which element must be the last element inside the <manifest> element?",
+    "options": [
+      "<application>",
+      "<activity>",
+      "<provider>",
+      "<action>"
+    ],
+    "answer": "<application>"
+  },
+  {
+    "id": 33,
+    "question": "Which two elements are required in the manifest file and should occur only once?",
+    "options": [
+      "<activity> and <service>",
+      "<manifest> and <application>",
+      "<intent-filter> and <action>",
+      "<receiver> and <provider>"
+    ],
+    "answer": "<manifest> and <application>"
+  },
+  {
+    "id": 34,
+    "question": "In the manifest file's app components, what subclass does the <receiver> tag represent?",
+    "options": [
+      "Activity",
+      "Service",
+      "BroadcastReceiver",
+      "ContentProvider"
+    ],
+    "answer": "BroadcastReceiver"
+  },
+  {
+    "id": 35,
+    "question": "Which manifest element specifies the types of intents that an activity, service, or broadcast receiver can respond to?",
+    "options": [
+      "<category>",
+      "<action>",
+      "<uses-permission>",
+      "<intent-filter>"
+    ],
+    "answer": "<intent-filter>"
+  },
+  {
+    "id": 36,
+    "question": "Which programming language used in Android development is close to C# and Java, making it easy for programmers to switch between them?",
+    "options": [
+      "Kotlin",
+      "Swift",
+      "C++",
+      "Lua"
+    ],
+    "answer": "C++"
+  },
+  {
+    "id": 37,
+    "question": "Which element in the AndroidManifest.xml file contains sub-elements that declare each of the application's components?",
+    "options": [
+      "<manifest>",
+      "<application>",
+      "<intent-filter>",
+      "<activity>"
+    ],
+    "answer": "<application>"
+  },
+  {
+    "id": 38,
+    "question": "In the manifest file, what serves as the default icon and label for each of the app's components?",
+    "options": [
+      "The icon and label set in the <intent-filter> element",
+      "The icon and label set in the <manifest> element",
+      "The icon and label set in the <application> element",
+      "The icon and label set in the <activity> element"
+    ],
+    "answer": "The icon and label set in the <application> element"
+  },
+  {
+    "id": 39,
+    "question": "What tag is required in the manifest file for each subclass of an Activity?",
+    "options": [
+      "<service>",
+      "<receiver>",
+      "<provider>",
+      "<activity>"
+    ],
+    "answer": "<activity>"
+  },
+  {
+    "id": 40,
+    "question": "What tag is used in the manifest file to declare each subclass of a Service?",
+    "options": [
+      "<service>",
+      "<activity>",
+      "<receiver>",
+      "<intent-filter>"
+    ],
+    "answer": "<service>"
+  },
+  {
+    "id": 41,
+    "question": "What tag is used in the manifest file to declare each subclass of a ContentProvider?",
+    "options": [
+      "<provider>",
+      "<service>",
+      "<receiver>",
+      "<action>"
+    ],
+    "answer": "<provider>"
+  },
+  {
+    "id": 42,
+    "question": "What must be declared in the manifest file for the app to access protected parts of the system or other apps?",
+    "options": [
+      "The app's package name",
+      "The hardware and software features",
+      "The permissions that the app needs",
+      "The default icon and label"
+    ],
+    "answer": "The permissions that the app needs"
+  },
+  {
+    "id": 43,
+    "question": "Which element adds an action to an intent filter?",
+    "options": [
+      "<category>",
+      "<action>",
+      "<manifest>",
+      "<provider>"
+    ],
+    "answer": "<action>"
+  },
+  {
+    "id": 44,
+    "question": "Which element adds a category name to an intent filter?",
+    "options": [
+      "<action>",
+      "<category>",
+      "<receiver>",
+      "<uses-permission>"
+    ],
+    "answer": "<category>"
+  },
+  {
+    "id": 45,
+    "question": "According to the manifest file guidelines, which element dictates the hardware and software used or required by the app?",
+    "options": [
+      "<uses-permission>",
+      "<uses-feature>",
+      "<intent-filter>",
+      "<action>"
+    ],
+    "answer": "<uses-feature>"
+  }
+]
